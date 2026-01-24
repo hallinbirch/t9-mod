@@ -1,4 +1,4 @@
-name: Build and Publish Project
+name: Build and Publish Project Test
 on:
   push:
     branches:
